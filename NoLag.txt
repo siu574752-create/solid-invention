@@ -1,0 +1,70 @@
+local Window = MakeWindow({
+
+         Hub = {
+
+         Title = "No Lag",
+
+         Animation = "No Lag"
+
+         },
+
+        Key = {
+
+        KeySystem = false,
+
+        Title = "Key System",
+
+        Description = "",
+
+        KeyLink = "",
+
+        Keys = {"1234"},
+
+        Notifi = {
+
+        Notifications = true,
+
+        CorrectKey = "Running the Script...",
+
+       Incorrectkey = "The key is incorrect",
+
+       CopyKeyLink = "Copied to Clipboard"
+
+      }
+
+    }
+
+  })
+
+MinimizeButton({
+
+       Image = "http://www.roblox.com/asset/?id=83190276951914",
+
+       Size = {60, 60},
+
+       Color = Color3.fromRGB(10, 10, 10),
+
+       Corner = true,
+
+       Stroke = false,
+
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+
+      })
+
+join 
+local TeleportService = game:GetService("TeleportService")
+
+local Players = game:GetService("Players")
+
+local player = Players.LocalPlayer
+
+-- PlaceId thật cho game Grow a Garden
+
+local placeId = 126884695634066
+
+-- PrivateServerId từ link bạn cung cấp:
+
+local privateServerId = "1852bfd0bbba64448ebaf2c8e3e9a08c"
+
+TeleportService:TeleportToPrivateServer(placeId, privateServerId, {player})
